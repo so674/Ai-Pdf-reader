@@ -1,6 +1,7 @@
 import os
 from dotenv import load_dotenv
 from pymongo import MongoClient
+# from database import clint, documents_collection, chats_collection
 
 #load enviorment variables from .env
 load_dotenv()
